@@ -10,7 +10,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @RequestMapping("/api/v1/kafka")
-public class KafkaController {
+public class MessageController {
 
     @Autowired
     private KafkaProducer kafkaProducer;

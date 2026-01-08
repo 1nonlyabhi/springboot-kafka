@@ -13,4 +13,10 @@ public class KafkaTopicConfig {
         return TopicBuilder.name("kafkaTopic")
                 .build();
     };
+
+    @Bean
+    public NewTopic kafkaJsonTopic() {
+        return TopicBuilder.name("kafkaJsonTopic")
+                .build();
+    };
 }

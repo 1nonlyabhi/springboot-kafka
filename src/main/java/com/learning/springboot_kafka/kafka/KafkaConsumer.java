@@ -1,5 +1,6 @@
 package com.learning.springboot_kafka.kafka;
 
+import com.learning.springboot_kafka.payload.User;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.kafka.annotation.KafkaListener;
